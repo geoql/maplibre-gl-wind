@@ -18,12 +18,12 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@deck.gl/core": "^9.4.0",
-    "@deck.gl/layers": "^9.4.0",
+    "@deck.gl/core": "^9.4.2",
+    "@deck.gl/layers": "^9.4.2",
     "@deck.gl/mapbox": "catalog:",
-    "@luma.gl/core": "^9.4.2",
-    "@luma.gl/engine": "^9.4.2",
-    "@luma.gl/shadertools": "^9.4.2",
+    "@luma.gl/core": "^9.4.3",
+    "@luma.gl/engine": "^9.4.3",
+    "@luma.gl/shadertools": "^9.4.3",
     "@nuxt/scripts": "catalog:",
     "@nuxtjs/color-mode": "catalog:",
     "@openpanel/nuxt": "catalog:",
