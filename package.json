@@ -59,27 +59,27 @@
     "publish:jsr": "pnpm dlx jsr publish"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@commitlint/types": "^21.2.3",
-    "@deck.gl/core": "^9.4.0",
-    "@deck.gl/layers": "^9.4.0",
-    "@luma.gl/core": "^9.4.2",
-    "@luma.gl/engine": "^9.4.2",
-    "@luma.gl/shadertools": "^9.4.2",
-    "@types/node": "^26.6.5",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
+    "@deck.gl/core": "^9.4.2",
+    "@deck.gl/layers": "^9.4.2",
+    "@luma.gl/core": "^9.4.3",
+    "@luma.gl/engine": "^9.4.3",
+    "@luma.gl/shadertools": "^9.4.3",
+    "@types/node": "^26.6.12",
     "husky": "^9.1.7",
     "is-ci": "^4.1.0",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.7.0",
     "typescript": "^7.0.2",
-    "vite-plus": "^1.4.0"
+    "vite-plus": "^1.10.0"
   },
   "peerDependencies": {
-    "@deck.gl/core": ">=9.0.0",
-    "@deck.gl/layers": ">=9.0.0",
-    "@luma.gl/core": ">=9.0.0",
-    "@luma.gl/engine": ">=9.0.0",
-    "@luma.gl/shadertools": ">=9.0.0"
+    "@deck.gl/core": "^9.4.2",
+    "@deck.gl/layers": "^9.4.2",
+    "@luma.gl/core": "^9.4.3",
+    "@luma.gl/engine": "^9.4.3",
+    "@luma.gl/shadertools": "^9.4.3"
   },
   "devEngines": {
     "runtime": {
@@ -90,5 +90,5 @@
   "engines": {
     "node": ">=24.0.0"
   },
-  "packageManager": "pnpm@12.15.0+sha512.b3951d6d6ff4a9f13dc7cf56cd28d2b8eb37dbcc9c68e52e1e1191873ea9f82a017287ab50baadc5ccc494f036c67c0e47eb13608c2fa36f47711b61ea128e61"
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
 }
