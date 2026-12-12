@@ -45,7 +45,7 @@
   "scripts": {
     "build": "vp pack",
     "check": "vp check",
-    "test": "vp test run",
+    "test": "vp test run && node scripts/check-peer-range.mjs",
     "prepare": "is-ci || husky",
     "lint": "vp lint",
     "lint:fix": "vp lint --fix",
@@ -75,11 +75,11 @@
     "vite-plus": "^1.10.0"
   },
   "peerDependencies": {
-    "@deck.gl/core": "^9.4.2",
-    "@deck.gl/layers": "^9.4.2",
-    "@luma.gl/core": "^9.4.3",
-    "@luma.gl/engine": "^9.4.3",
-    "@luma.gl/shadertools": "^9.4.3"
+    "@deck.gl/core": ">=9.0.0",
+    "@deck.gl/layers": ">=9.0.0",
+    "@luma.gl/core": ">=9.0.0",
+    "@luma.gl/engine": ">=9.0.0",
+    "@luma.gl/shadertools": ">=9.0.0"
   },
   "devEngines": {
     "runtime": {
