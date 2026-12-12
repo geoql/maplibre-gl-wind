@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.4](https://github.com/geoql/maplibre-gl-wind/compare/v0.2.3...v0.2.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* **release:** keep the published peer ranges, and let GitHub sign the release ([e48b0d4](https://github.com/geoql/maplibre-gl-wind/commit/e48b0d43c25ff14ab6aa3cbac8c394789bd4474a))
+* **release:** keep the published peer ranges, and let GitHub sign the release ([e340b60](https://github.com/geoql/maplibre-gl-wind/commit/e340b60f38ac1c62d94fb6d3b44947d13f1f4339))
+
+
+### Miscellaneous
+
+* **deps:** upgrade every dependency to its latest release ([#11](https://github.com/geoql/maplibre-gl-wind/issues/11)) ([271569f](https://github.com/geoql/maplibre-gl-wind/commit/271569fc0f363a1ff02a913804eca3a8ef4e8b6e))
+
 ## [0.2.3](https://github.com/geoql/maplibre-gl-wind/compare/v0.2.2...v0.2.3) (2026-10-28)
 
 
